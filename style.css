@@ -1,0 +1,143 @@
+/* Layout */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    border: 40px solid #f4c542;  
+    box-sizing: border-box;  
+}
+
+/* Center container */
+#game-container {
+    margin: 30px 160px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: white;
+    text-align: center;
+    max-width: 1200px;   
+    width: 95%;        
+}
+
+/* Title */
+h1 {
+    margin: 10px 0;
+    font-size: 42px;
+}
+
+/* Message */
+#message {
+    margin: 10px 0;
+    font-weight: bold;
+    min-height: 24px;
+}
+
+/* Board */
+#board {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.row {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+/* Tiles */
+.tile {
+    width: min(40px, 8vw);
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Tile colors */
+.correct { background-color: green; color: white; }
+.present { background-color: goldenrod; color: white; }
+.absent { background-color: gray; color: white; }
+
+/* Keyboard */
+#keyboard {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.keyboard-row {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+.key {
+    padding: 10px 12px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: #eee;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.key:hover {
+    background-color: #ddd;
+}
+
+/* Key colors */
+.key.correct { background-color: green; color: white; }
+.key.present { background-color: goldenrod; color: white; }
+.key.absent { background-color: gray; color: white; }
+
+/* Button */
+#new-game {
+    margin-top: 20px;
+    padding: 10px 16px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+#new-game:hover {
+    background-color: #555;
+}
+
+/* Side bars */
+.side-bar {
+    position: fixed;
+    top: 0;
+    width: 375px;
+    height: 100vh;
+    background-color: #5a0019;
+    display: flex;
+    display: flex;
+    justify-content: center; 
+    align-items: center;  
+}
+
+.left-bar { left: 0; }
+.right-bar { right: 0; }
+
+/* Side images */
+.side-photo {
+    align-items: center;
+    justify-content: center;
+    width: 250px;
+    opacity: 0.9;
+    border-radius: 10px;
+}
